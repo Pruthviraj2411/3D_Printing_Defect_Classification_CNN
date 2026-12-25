@@ -4,8 +4,8 @@ An end-to-end deep learning project that classifies 3D printing defects from ima
 
 ## Live Demo
 
-- **Streamlit App:** https://3d-printing-defect-classification-cnn.streamlit.app/
-- **Repository:** https://github.com/Pruthviraj2411/3D_Printing_Defect_Classification_CNN
+- **Website:** [https://3d-printing-defect-classification-cnn.streamlit.app](https://3d-printing-defect-classification-cnn.streamlit.app)
+- **Repository:** [https://github.com/Pruthviraj2411/3D_Printing_Defect_Classification_CNN](https://github.com/Pruthviraj2411/3D_Printing_Defect_Classification_CNN)
 
 ## Defect Classes
 
